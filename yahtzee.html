@@ -1,0 +1,80 @@
+<html>
+    <!-- Metadata and Resources -->
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width", initial-scale="1.0"/>
+    <title>Yahtzee Board Game</title>
+    <link rel="stylesheet" type="text/css" href="yahtzeeStyles.css"/>
+</head>
+<body>
+    <!-- Container for the game board -->
+    <main class="main_container">
+        <!-- Left side of game board -->
+        <section class="left_column">
+            <!-- Top half of left side of game board 
+                - Places title "Yahtzee" on screen
+                - Places Reset Button on screen
+            -->
+            <div class="top_left">
+                <h1>Yahtzee</h1>
+                <article class="buttons reset_button">
+                    <button id="resetButton">Reset Game</button>
+                </article>
+            </div>
+            <!-- Container for messages to appear on screen -->
+            <article class="message_container"></article>
+            <!-- Container for the rolling animation area -->
+            <article class="rolling_container"></article>
+            <!-- Bottom half of left side of game board -->
+            <div class="bottom_left">
+                <!-- Container for holding dice
+                    - Intilializes five dice to appear on screen
+                -->
+                <article class="dice_container">
+                    <div class="die" id="die1" data-value="1"></div>
+                    <div class="die" id="die2" data-value="2"></div>
+                    <div class="die" id="die3" data-value="3"></div>
+                    <div class="die" id="die4" data-value="4"></div>
+                    <div class="die" id="die5" data-value="5"></div>
+                </article>
+                <!-- Places Roll Button on screen -->
+                <article class="buttons roll_button">
+                    <button id="rollButton">Roll the Dice</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- Right side of game board -->
+        <section class="right_column">
+            <!-- Places scoreboard on screen -->
+            <article class="scoreboard">
+                <!-- Creates a table for scoreboard with two columns and 16 rows -->
+                <table>
+                    <tr>
+                        <th>Categories</th>
+                        <th>Points</th>
+                    </tr>
+                    <tr><td>Ones</td><td></td></tr>
+                    <tr><td>Twos</td><td></td></tr>
+                    <tr><td>Threes</td><td></td></tr>
+                    <tr><td>Fours</td><td></td></tr>
+                    <tr><td>Fives</td><td></td></tr>
+                    <tr><td>Sixes</td><td></td></tr>
+                    <tr><td>Sum</td><td></td></tr>
+                    <tr><td>Bonus</td><td></td></tr>
+                    <tr><td>Three of a Kind</td><td></td></tr>
+                    <tr><td>Four of a Kind</td><td></td></tr>
+                    <tr><td>Full House</td><td></td></tr>
+                    <tr><td>Small Straight</td><td></td></tr>
+                    <tr><td>Large Straight</td><td></td></tr>
+                    <tr><td>Chance</td><td></td></tr>
+                    <tr><td>Yahtzee</td><td></td></tr>
+                    <tr><td>Total Sum</td><td></td></tr>
+                </table>
+            </article>
+        </section>
+    </main>
+    <!-- Links the JavaScript file for usage -->
+    <script src="yahtzee.js"></script>
+</body>
+</html>
